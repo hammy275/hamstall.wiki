@@ -10,3 +10,11 @@ What hamstall does when uninstalling a program:
 
 1. Run the uninstall script (runs the command `rm -rf ~/.hamstall/bin/NameOfArchive`)
 2. Delete the uninstall script. 
+
+What hamstall does when listing programs:
+
+1. Run the command `ls ~/.hamstall`
+
+What hamstall does when removing itself:
+
+1. Remove the ~/.hamstall directory `rm -rf ~/.hamstall`.
