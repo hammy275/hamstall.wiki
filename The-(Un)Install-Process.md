@@ -17,4 +17,4 @@ What hamstall does when listing programs:
 
 What hamstall does when removing itself:
 
-1. Remove the ~/.hamstall directory `rm -rf ~/.hamstall`.
+1. Remove the ~/.hamstall directory `rm -rf ~/.hamstall`
