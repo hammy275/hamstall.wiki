@@ -5,4 +5,4 @@ DISCLAIMER 2: Updates of this program may result in the breaking of previous ins
 If you really want to use this program:
 
 1. Download this repository
-2. Run `python3 hamstall.py -help` in the repo's directory to view help for the program! The parameter -first can be used to run first time setup.
+2. Run `python3 hamstall.py -help` in the repo's directory to view help for the program! The parameter --first (or -f) can be used to run first time setup.
