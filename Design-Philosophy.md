@@ -1,0 +1,1 @@
+There should be no required format for a supplied archive. Otherwise, this would just be another dpkg or similar. The intention behind this is to install random archives found on the internet (for example, if a .deb file isn't provided or you're using a distro that doesn't use .deb files and the site and your repo doesn't provide a replacement). 
