@@ -20,4 +20,4 @@ What hamstall does when listing programs:
 What hamstall does when removing itself:
 
 1. Remove each program from PATH like as done in step 3 of removal of a program. This step does not remove the program itself.
-2. Remove the ~/.hamstall directory `rm -rf ~/.hamstall`. This includes all programs installed with hamstall.
+2. Remove the ~/.hamstall directory. This includes all programs installed with hamstall.
