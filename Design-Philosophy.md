@@ -1,3 +1,3 @@
-There will be no required format for a supplied archive. Otherwise, this program would just be another dpkg or similar. The intention behind this is to install programs that are provided as archives (such as [Teeworlds](https://www.teeworlds.com/)).
+There will be no required format for a supplied archive. Otherwise, this program would just be another dpkg or similar. The intention behind this is to install programs that are provided as archives.
 
 This program will always support leaving the Python file in whatever directory you put it in (making one time setup optional). I may sooner or later allow it to become portable where the only requirement is to type a couple commands to add/remove programs to/from PATH and to add/remove the hamstall alias.
