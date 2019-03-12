@@ -1,6 +1,6 @@
 DISCLAIMER: This program is not and may not ever be production ready.
 
-DISCLAIMER 2: Updates of this program may result in the breaking of previous installations. For example, [this commit](https://github.com/hammy3502/hamstall/commit/31df4219676d368904076985b2b5ff212281f87c) breaks uninstalling of programs installed before this change. 
+DISCLAIMER 2: Updates of this program may result in the breaking of previous installations. For example, [this commit](https://github.com/hammy3502/hamstall/commit/31df4219676d368904076985b2b5ff212281f87c) broke uninstalling of programs installed before this change and [this one](https://github.com/hammy3502/hamstall/commit/f42e7160c681612e7cb66632b110e4d03be2b18a) broke it again. 
 
 If you really want to use this program:
 
