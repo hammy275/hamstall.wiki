@@ -3,7 +3,7 @@ What hamstall does when installing a program:
 1. Remove and re-create the directory ~/.hamstall/temp
 2. Extract the archive to ~/.hamstall/temp
 3. Creates directory for program in ~/.hamstall/bin
-4. Moves the contents of ~/.hamstall/temp/NameOfArchive to ~/.hamstall/bin/NameOfArchive (note that NameOfArchive does not include its extension)
+4. Moves the contents of ~/.hamstall/temp/NameOfArchive (or ~/.hamstall/temp/NameOfArchive/NameOfArchive if it exists) to ~/.hamstall/bin/NameOfArchive (note that NameOfArchive does not include its extension)
 5. Add program to list of programs in ~/.hamstall/database
 6. Add the line `export PATH=$PATH:~/.hamstall/bin/NameofArchive` to ~/.bashrc.
 
