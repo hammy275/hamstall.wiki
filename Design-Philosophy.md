@@ -1,3 +1,3 @@
-There will be no required format for a supplied archive. Otherwise, this program would just be another dpkg or similar. The intention behind this is to install programs that are provided as archives.
+There will be no required format for a supplied archive. Otherwise, this program would just be another dpkg or similar. The intention behind this is to install programs that are provided as archives (such as [Teeworlds](https://www.teeworlds.com/)).
 
 As a result of this however, things can be very weird. For example, we need to ask the user for things such as running files inside the extracted archives. One case where this occurs is when games that are distributed as archives, as they are usually expected to be in the folder with the rest of its files when run.
