@@ -1,2 +1,1 @@
 * The update function won't work until the official release (the version text file will remain at 1.1)
-* If your bashrc contains lines with the same string as a program name with spaces on each side of it, the line will most likely get removed when removing that program through hamstall!
