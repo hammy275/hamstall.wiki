@@ -30,4 +30,4 @@ What hamstall does during first time setup:
 3. Create a default config in ~/.hamstall/config
 4. Copy the hamstall Python file to ~/.hamstall/
 5. Copy version file to ~/.hamstall/
-6. Add the line "source ~/.hamstall/.bashrc" to ~/.bashrc and adds an alias for hamstall to ~/.hamstall/.bashrc
+6. Add the line `source ~/.hamstall/.bashrc` to ~/.bashrc and adds an alias for hamstall to ~/.hamstall/.bashrc
