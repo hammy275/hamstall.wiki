@@ -4,4 +4,4 @@ This folder is broken down into 2 additional folders: bin (for storing programs)
 
 hamstall uses the file ~/.hamstall/database for storing a list of installed programs and ~/.hamstall/config for storing configuration information.
 
-hamstall also edits the file ~/.bashrc for PATH, adding to the file and removing the lines it added (even if they change their place in the file) and for creating an alias to let hamstall be run from any directory.
+hamstall also edits the file ~/.bashrc to reference ~/.hamstall/.bashrc, which is used for adding/removing programs from PATH and any aliases the user may have created with it.
