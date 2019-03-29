@@ -6,7 +6,7 @@ What hamstall does when installing a program:
 4. Moves the contents of ~/.hamstall/temp/NameOfArchive (or ~/.hamstall/temp/NameOfArchive/NameOfArchive if it exists) to ~/.hamstall/bin/NameOfArchive (note that NameOfArchive does not include its extension)
 5. Add program to list of programs in ~/.hamstall/database
 6. Add the line `export PATH=$PATH:~/.hamstall/bin/NameofArchive` to ~/.hamstall/.bashrc (if the user wants to)
-7. Adds for each user specified program: `alias NameChosenByUser='cd ~/.hamstall/bin/NameofArchive/ && ./NameChosenByUser' to ~/.hamstall/.bashrc`
+7. Adds for each user specified program: `alias NameChosenByUser='cd ~/.hamstall/bin/NameofArchive/ && ./NameChosenByUser'` to ~/.hamstall/.bashrc
 
 What hamstall does when uninstalling a program:
 
