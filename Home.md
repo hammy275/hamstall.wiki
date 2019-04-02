@@ -1,3 +1,5 @@
-Welcome to the in-development hamstall!
+Welcome to hamstall!
 
-This wiki is currently being set up for the first release of hamstall! Don't mind all the chaos, and assume this wiki speaks lies for now!
+hamstall is a program built for managing archives (at the moment .tar.gz, .tar.xz, and .zip).
+
+Feel free to take a look around the wiki!
