@@ -6,6 +6,8 @@ Ex. `hamstall -i ~/archive.tar.gz`
 `hamstall -d` or `hamstall --dirinstall`: Installs a directory onto your system.
 Ex. `hamstall -d ~/MyProgram/`
 
+`hamstall -g` or `hamstall --gitinstall`: Installs a remote git repository onto your system.
+
 `hamstall -r` or `hamstall --remove`: Removes an installed program from your system.
 Ex. `hamstall -r archive`
 
@@ -26,3 +28,5 @@ Ex. `hamstall -u`
 
 `hamstall -m` or `hamstall --manage`: Allows you to add a program to PATH, create binlinks, remove all binlinks and PATHs, or remove a program.
 Ex. `hamstall -m my_program`
+
+`hamstall -k` or `hamstall --remove-lock`: Removes lock that hamstall places when in use (should only be used if hamstall crashes).
