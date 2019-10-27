@@ -30,3 +30,5 @@ Ex. `hamstall -u`
 Ex. `hamstall -m my_program`
 
 `hamstall -k` or `hamstall --remove-lock`: Removes lock that hamstall places when in use (should only be used if hamstall crashes).
+
+`hamstall -c` or `hamstall --config``: Allows you to configure hamstall.
