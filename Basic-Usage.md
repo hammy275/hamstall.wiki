@@ -6,7 +6,7 @@ Ex. `hamstall -i ~/archive.tar.gz`
 `hamstall -d` or `hamstall --dirinstall`: Installs a directory onto your system.
 Ex. `hamstall -d ~/MyProgram/`
 
-`hamstall -g` or `hamstall --gitinstall`: Installs a remote git repository onto your system.
+`hamstall -g` or `hamstall --gitinstall`: Installs a remote git repository onto your system. Ex. `hamstall -g https://github.com/hammy3502/scrcpy-gui.git`
 
 `hamstall -r` or `hamstall --remove`: Removes an installed program from your system.
 Ex. `hamstall -r archive`
@@ -31,4 +31,4 @@ Ex. `hamstall -m my_program`
 
 `hamstall -k` or `hamstall --remove-lock`: Removes lock that hamstall places when in use (should only be used if hamstall crashes).
 
-`hamstall -c` or `hamstall --config``: Allows you to configure hamstall.
+`hamstall -c` or `hamstall --config`: Allows you to configure hamstall.
