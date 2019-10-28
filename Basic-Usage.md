@@ -26,7 +26,7 @@ Ex. `hamstall -v`
 `hamstall -u` or `hamstall --update`: Updates hamstall to the latest version.
 Ex. `hamstall -u`
 
-`hamstall -m` or `hamstall --manage`: Allows you to add a program to PATH, create binlinks, remove all binlinks and PATHs, or remove a program.
+`hamstall -m` or `hamstall --manage`: Allows you to add a program to PATH, create binlinks, create and remove .desktop files, remove all binlinks and PATHs, or remove a program.
 Ex. `hamstall -m my_program`
 
 `hamstall -k` or `hamstall --remove-lock`: Removes lock that hamstall places when in use (should only be used if hamstall crashes).
