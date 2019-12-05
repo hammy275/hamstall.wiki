@@ -1,8 +1,8 @@
 hamstall's feature set can be broken down into three categories: program installations, program configuration, and hamstall configuration. These are all documented below.
 
-## Program Installations
+**NOTE:** Although the below documentation contains command line parameters, all features here can be accessed without the command line using hamstall's GUI mode.
 
-**NOTE:** The below command line options are shown for CLI usage of hamstall. All usage of hamstall below is achievable from the GUI without needing to specify command line options.
+## Program Installations
 
 Programs can be installed from archives with `hamstall -i path/to/archive` or `hamstall --install path/to/archive`
 Programs can be installed from directories with `hamstall -d path/to/dir` or `hamstall --dirinstall path/to/dir`
