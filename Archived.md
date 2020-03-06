@@ -1,0 +1,1 @@
+This wiki is now archived, as hamstall has been moved. Check out [tarstall's wiki](https://github.com/hammy3502/tarstall/wiki) for more information!
